@@ -4,6 +4,13 @@
   align-items: center;
   height: 100vh;
   text-align: center;
+  background-color: #282c34;
+  
+    flex-direction: column;
+
+    justify-content: center;
+    font-size: calc(10px + 2vmin);
+    color: white;
 }
 
 .App-logo {

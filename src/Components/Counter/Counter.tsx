@@ -1,13 +1,17 @@
 import React from "react";
 import { CounterProps } from "./Counter.types";
 
-export const Counter = ({ counterValue, counterSetValue }: CounterProps) => {
+export const Counter = ({
+  counterValue,
+  counterSetValue,
+  stepperValue,
+}: CounterProps) => {
   const handleIncrement = (e: React.MouseEvent<HTMLButtonElement>) => {
-    counterSetValue((s) => s + 1);
+    counterSetValue((s) => s + 1 * stepperValue);
   };
 
   const handleDecrement = (e: React.MouseEvent<HTMLButtonElement>) => {
-    counterSetValue((s) => s - 1);
+    counterSetValue((s) => s - 1 * stepperValue);
   };
 
   return (
