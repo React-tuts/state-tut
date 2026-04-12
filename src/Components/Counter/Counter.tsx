@@ -1,5 +1,6 @@
 import React from "react";
 import { CounterProps } from "./Counter.types";
+import { StyledButton } from "../StyledButton";
 
 /**
  * Counter Component - A simple counter with increment and decrement buttons
@@ -26,9 +27,19 @@ export const Counter = ({
   return (
     <>
       {/* Increment  */}
-      <button onClick={handleDecrement}>-</button>
+      <StyledButton
+        handleClick={handleDecrement}
+        styles={{ backgroundColor: "#7950f2", color: "#fff" }}
+      >
+        -
+      </StyledButton>
       <p>{`Count : ${counterValue} `}</p>
-      <button onClick={handleIncrement}>+</button>
+      <StyledButton
+        handleClick={handleIncrement}
+        styles={{ backgroundColor: "#7950f2", color: "#fff" }}
+      >
+        +
+      </StyledButton>
     </>
   );
 };

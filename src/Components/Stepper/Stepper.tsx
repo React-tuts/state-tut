@@ -1,5 +1,6 @@
 import React from "react";
 import { StepperProps } from "./Stepper.types";
+import { StyledButton } from "../StyledButton";
 /**
  * Stepper component
  * @param StepperProps
@@ -15,9 +16,19 @@ export const Stepper = ({ stepperValue, stepperSetValue }: StepperProps) => {
   };
   return (
     <>
-      <button onClick={handleDown}>-</button>
+      <StyledButton
+        handleClick={handleDown}
+        styles={{ backgroundColor: "#7950f2", color: "#fff" }}
+      >
+        -
+      </StyledButton>
       <p>{`Stepper : ${stepperValue}`}</p>
-      <button onClick={hanldeUp}>+</button>
+      <StyledButton
+        handleClick={hanldeUp}
+        styles={{ backgroundColor: "#7950f2", color: "#fff" }}
+      >
+        +
+      </StyledButton>
     </>
   );
 };
